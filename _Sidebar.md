@@ -1,1 +1,3 @@
-[[Home|Home]]
+- [[Welcome!|Home]]
+- Hello
+
