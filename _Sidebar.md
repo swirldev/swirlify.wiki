@@ -7,6 +7,7 @@
 - [[How to Add Questions to a Lesson|How to Add Questions to a Lesson]]
 - [[Types of Questions|Types of Questions]]
 - [[Managing the Course Manifest|Managing the Course Manifest]]
+- [[Converting materials from other formats into a swirl course|Converting materials from other formats into a swirl course]]
 
 # Style Guidelines
 - [[How to Write Effective Lessons|How to Write Effective Lessons]]

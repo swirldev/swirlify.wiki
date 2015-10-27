@@ -36,3 +36,13 @@ Course_Name
 ```
 
 The `MANIFEST` file contains the order in which lessons will be displayed.
+
+## How do I get started writing swirl courses?
+
+We highly recommend using [RStudio](https://www.rstudio.com/) for writing swirl 
+courses and using swirlify. The swirlify package is intended to be used with an
+R console and a text editor simultaneously open. In this way, RStudio provides
+the perfect environment.
+
+[[Click here|Creating a New Course]] to start learning how to create your own
+swirl courses.
