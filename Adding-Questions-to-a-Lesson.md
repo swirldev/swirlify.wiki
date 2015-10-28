@@ -5,6 +5,8 @@ should write lessons using a text editor and an R console simultaneously.
 [RStudio](https://www.rstudio.com/) provides the perfect environment for writing
 swirl courses.
 
+## Lesson Structure
+
 Lessons are sequences of questions that have the following general structure:
 
 ```yaml
@@ -23,6 +25,8 @@ inside of swirl. To find out more about how different kinds of questions
 behave see [[Types of Questions|Types of Questions]]. What follows the class is
 a set of key-value pairs that will be used to render the question when a
 student is using swirl.
+
+## The Meta Question
 
 When I created the *How to use pnorm* lesson in the *Normal Distribution 
 Functions in R* course my text editor displayed a `lesson.yaml` file that
@@ -49,8 +53,49 @@ swirl requires.
 - `Type` must be either `Standard` or `Coursera`. If you're developing a swirl
 course in conjunction with a Coursera course see [[Linking a swirl Course with a Coursera Course|Linking a swirl Course with a Coursera Course]]
 for more information. Otherwise just use `Standard`.
-- `Organization` should be the name of the author's organization if there is one. Otherwise this can be blank.
+- `Organization` should be the name of the author's organization if there is 
+one. Otherwise this can be blank.
 - `Version` is set by swirlify and should not be modified.
 
+## Writing Questions Using `wq_` Functions
+
 Now that you've made swirlify aware of which lesson you're working on and you've
-set up the meta question you can now start adding swirl questions. 
+set up the meta question you can now start adding swirl questions! You should
+add questions using the functions swirlify provides which follow the schema
+`wq_[type of question]()`. The `wq_` portion of the function schema is an
+abbreviation for **write question**. If you're using an R console with tab
+completion (like in RStudio) then on a western English keyboard it should be easy
+to type `W` then `Q` then `Tab` in order to get a list of all the question types
+you can add to the lesson you're working on.
+
+The most simple kind of question is a message question. A message question will
+show the user a string of text and prompt them to press enter. To add a message
+question simply type the following into your R console:
+
+```r
+wq_message()
+```
+
+After executing `wq_message()` my *How to use pnorm* `lesson.yaml` now looks
+like this:
+
+```yaml
+- Class: meta
+  Course: Normal Distribution Functions in R
+  Lesson: How to use pnorm
+  Author: your name goes here
+  Type: Standard
+  Organization: your organization's name goes here
+  Version: 2.3.1
+
+- Class: text
+  Output: put your text output here
+```
+
+You can replace `put your text output here` with whatever text you want the
+student to see. You should continue adding questions to your lesson by using the
+`wq_` family of functions. A `wq_` function will always append a question to
+the end of the `lesson.yaml` file you're working on. To find out more about
+other question types see [[Types of Questions|Types of Questions]].
+
+

@@ -11,6 +11,11 @@
 - [[Writing Custom Tests|Writing Custom Tests]]
 - [[Including Data in a Lesson|Including Data in a Lesson]]
 - [[Converting materials from other formats into a swirl course|Converting materials from other formats into a swirl course]]
+- [[Using Special Characters in Lessons|Using Special Characters in Lessons]]
+
+# Testing Lessons
+- [[Interactively Testing a Lesson|Interactively Testing a Lesson]]
+- [[Testing Correctness of Command and Multiple Choice Questions|Testing Correctness of Command and Multiple Choice Questions]]
 
 # Style Guidelines
 - [[Writing Effective Lessons|Writing Effective Lessons]]
