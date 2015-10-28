@@ -20,6 +20,7 @@
 
 # Style Guidelines
 - [[Writing Effective Lessons|Writing Effective Lessons]]
+- [[Question Examples|Question Examples]]
 
 # Sharing Courses
 - [[Distributing Your Course|Distributing Your Course]]
