@@ -1,18 +1,19 @@
 # Getting Started
 - [[Welcome!|Home]]
 - [[Creating a New Course|Creating a New Course]]
-- [[Resuming Work on a Course|Resuming Work on a Course]]
+- [[Creating a New Lesson in an Existing Course|Creating a New Lesson in an Existing Course]]
+- [[Resuming Work on a Lesson in an Existing Course|Resuming Work on a Lesson in an Existing Course]]
 
 # Writing Lessons
-- [[How to Add Questions to a Lesson|How to Add Questions to a Lesson]]
+- [[Adding Questions to a Lesson|Adding Questions to a Lesson]]
 - [[Types of Questions|Types of Questions]]
 - [[Managing the Course Manifest|Managing the Course Manifest]]
 - [[Writing Custom Tests|Writing Custom Tests]]
 - [[Converting materials from other formats into a swirl course|Converting materials from other formats into a swirl course]]
 
 # Style Guidelines
-- [[How to Write Effective Lessons|How to Write Effective Lessons]]
+- [[Writing Effective Lessons|Writing Effective Lessons]]
 
 # Sharing Courses
-- [[How to Distribute Your Course|How to Distribute Your Course]]
-- [[How to Share a Lesson as a Webpage|How to Share a Lesson as a Webpage]]
+- [[Distributing Your Course|Distributing Your Course]]
+- [[Sharing a Lesson as a Webpage|Sharing a Lesson as a Webpage]]

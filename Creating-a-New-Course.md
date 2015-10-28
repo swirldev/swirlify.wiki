@@ -36,8 +36,8 @@ lesson! Before we continue, let's take a look at the file/folder structure that
 ```
 
 - `lesson.yaml` is where you will write all of the questions for this lesson.
-- `initLesson.R` is a R script that is run immediately before the lesson starts.
-you can use `initLesson.R` to load datasets or to set up other environmental
+- `initLesson.R` is an R script that is run immediately before the lesson starts.
+You can use `initLesson.R` to load datasets or to set up other environmental
 variables.
 - `dependson.txt` is a list of R packages that your course requires. When the
 lesson begins, swirl will attempt to load every package listed in 
@@ -47,3 +47,11 @@ the package then the package will be installed from CRAN. `dependson.txt` should
 list only one package name per line.
 - The purpose of `customTests.R` is thoroughly discussed in 
 [[Writing Custom Tests|Writing Custom Tests]].
+
+Time to add some questions to your new lesson! Find out how in 
+[[How to Add Questions to a Lesson|How to Add Questions to a Lesson]]. You might
+be curious about how to resume working on a swirl course you've already started,
+in that case you should read 
+[[Creating a New Lesson in an Existing Course|Creating a New Lesson in an Existing Course]]
+and
+[[Resuming Work on a Lesson in an Existing Course|Resuming Work on a Lesson in an Existing Course]].
