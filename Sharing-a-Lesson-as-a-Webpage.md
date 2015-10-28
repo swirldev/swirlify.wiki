@@ -8,8 +8,8 @@ through:
 # Maybe you're already working on a lesson. You can check!
 get_current_lesson()
 
-# Or you can set the lesson you want to share with:
-set_lesson("How to use pnorm", "Normal Distribution Functions in R")
+# Or you can interactively set the lesson.yaml you want to share with:
+set_lesson()
 
 # Now we can create the HTML file:
 lesson_to_html()
