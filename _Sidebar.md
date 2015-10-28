@@ -9,6 +9,7 @@
 - [[Types of Questions|Types of Questions]]
 - [[Managing the Course Manifest|Managing the Course Manifest]]
 - [[Writing Custom Tests|Writing Custom Tests]]
+- [[Including Data in a Lesson|Including Data in a Lesson]]
 - [[Converting materials from other formats into a swirl course|Converting materials from other formats into a swirl course]]
 
 # Style Guidelines
@@ -17,3 +18,7 @@
 # Sharing Courses
 - [[Distributing Your Course|Distributing Your Course]]
 - [[Sharing a Lesson as a Webpage|Sharing a Lesson as a Webpage]]
+- [[Licensing Your Course|Licensing Your Course]]
+
+# Connecting Courses to Other Services
+- [[Linking a swirl Course with a Coursera Course|Linking a swirl Course with a Coursera Course]]

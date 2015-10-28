@@ -13,7 +13,7 @@ Then to resume working on *How to use pnorm* I need to make swirlify aware of
 which lesson I want to work on using `set_lesson()`:
 
 ```r
-# Choose the lesson interactively
+# Choose the lesson.yaml file that you want to work on interactively
 set_lesson()
 
 # OR
