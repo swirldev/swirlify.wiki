@@ -21,5 +21,5 @@ new_lesson("How to use qnorm", "Normal Distribution Functions in R")
 
 Executing the `new_lesson()` function will open up the `lesson.yaml` file in 
 your text editor for the *How to use qnorm* lesson. You can now start adding
-questions to this lesson. To find out more about how to add questions to lesson
+questions to this lesson. To find out more about how to add questions to a lesson
 see [[Adding Questions to a Lesson|Adding Questions to a Lesson]].
