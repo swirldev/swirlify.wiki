@@ -3,6 +3,7 @@
 - [[Creating a New Course|Creating a New Course]]
 - [[Creating a New Lesson in an Existing Course|Creating a New Lesson in an Existing Course]]
 - [[Resuming Work on a Lesson in an Existing Course|Resuming Work on a Lesson in an Existing Course]]
+- [[Checking Which Lesson You're Working On|Checking Which Lesson You're Working On]]
 
 # Writing Lessons
 - [[Adding Questions to a Lesson|Adding Questions to a Lesson]]
@@ -10,7 +11,7 @@
 - [[Managing the Course Manifest|Managing the Course Manifest]]
 - [[Writing Custom Tests|Writing Custom Tests]]
 - [[Including Data in a Lesson|Including Data in a Lesson]]
-- [[Converting materials from other formats into a swirl course|Converting materials from other formats into a swirl course]]
+- [[Converting Materials from Other Formats Into a swirl Lesson|Converting Materials from Other Formats Into a swirl Lesson]]
 - [[Using Special Characters in Lessons|Using Special Characters in Lessons]]
 
 # Testing Lessons

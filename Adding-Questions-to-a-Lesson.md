@@ -97,5 +97,3 @@ student to see. You should continue adding questions to your lesson by using the
 `wq_` family of functions. A `wq_` function will always append a question to
 the end of the `lesson.yaml` file you're working on. To find out more about
 other question types see [[Types of Questions|Types of Questions]].
-
-
