@@ -49,7 +49,7 @@ list only one package name per line.
 [[Writing Custom Tests|Writing Custom Tests]].
 
 Time to add some questions to your new lesson! Find out how in 
-[[How to Add Questions to a Lesson|How to Add Questions to a Lesson]]. You might
+[[Adding Questions to a Lesson|Adding Questions to a Lesson]]. You might
 be curious about how to resume working on a swirl course you've already started,
 in that case you should read 
 [[Creating a New Lesson in an Existing Course|Creating a New Lesson in an Existing Course]]
