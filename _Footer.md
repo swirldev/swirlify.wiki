@@ -1,0 +1,1 @@
+This documentation is accurate for swirlify version **0.3.1**. If you believe changes should be made to this document please [open a new issue](https://github.com/swirldev/swirlify/issues/new).
