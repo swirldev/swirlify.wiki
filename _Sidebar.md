@@ -15,8 +15,8 @@
 - [[Using Special Characters in Lessons|Using Special Characters in Lessons]]
 
 # Testing Lessons
-- [[Interactively Testing a Lesson|Interactively Testing a Lesson]]
-- [[Testing Correctness of Command and Multiple Choice Questions|Testing Correctness of Command and Multiple Choice Questions]]
+- [[Demo Your Lesson|Demo Your Lesson]]
+- [[Testing the Structure of Your Lesson|Testing the Structure of Your Lesson]]
 
 # Style Guidelines
 - [[Writing Effective Lessons|Writing Effective Lessons]]
