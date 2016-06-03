@@ -1,3 +1,9 @@
+---
+# ATTENTION!
+
+This documentation is deprecated. For the latest version of the swirlify documentation please visit: http://swirlstats.com/swirlify
+---
+
 The swirlify package supports writing 8 types of questions. As discussed in
 [[Adding Questions to a Lesson|Adding Questions to a Lesson]] questions are made
 up of key-value pairs. Many of these key-value pairs are shared between types of
