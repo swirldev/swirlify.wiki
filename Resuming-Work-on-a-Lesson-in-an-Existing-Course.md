@@ -1,3 +1,9 @@
+---
+# ATTENTION!
+
+This documentation is deprecated. For the latest version of the swirlify documentation please visit: http://swirlstats.com/swirlify
+---
+
 I want to make some edits and additions to the *How to use pnorm* lesson I wrote
 for the *Normal Distribution Functions in R* course that I started back in
 [[Creating a New Course|Creating a New Course]]. First I need to set my working
