@@ -1,3 +1,9 @@
+---
+# ATTENTION!
+
+This documentation is deprecated. For the latest version of the swirlify documentation please visit: http://swirlstats.com/swirlify
+---
+
 First make sure that your current working directory is the directory where
 you want your swirl course to be saved. I have a folder in my `~/Developer/`
 directory where I like to work on swirl courses called `my_swirl_courses/` so
