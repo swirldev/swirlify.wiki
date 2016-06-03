@@ -1,3 +1,9 @@
+---
+# ATTENTION!
+
+This documentation is deprecated. For the latest version of the swirlify documentation please visit: http://swirlstats.com/swirlify
+---
+
 Time to add some questions to your lesson! Make sure that before you start
 adding questions you've started a new lesson using `new_lesson()` or you've
 made swirlify aware of the lesson you wish to work on using `set_lesson()`. You
