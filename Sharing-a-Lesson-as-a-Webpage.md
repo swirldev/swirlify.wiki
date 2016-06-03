@@ -1,3 +1,9 @@
+---
+# ATTENTION!
+
+This documentation is deprecated. For the latest version of the swirlify documentation please visit: http://swirlstats.com/swirlify
+---
+
 Students commonly want to be able to reference swirl lessons they've already
 taken without needing to interactively go through the lesson. The 
 `lesson_to_html()` function will convert whatever lesson you're working on into
