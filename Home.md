@@ -1,3 +1,9 @@
+---
+# ATTENTION!
+
+This documentation is deprecated. For the latest version of the swirlify documentation please visit: http://swirlstats.com/swirlify
+---
+
 # Welcome!
 
 Welcome to the swirlify documentation. The swirlify package is designed to help
