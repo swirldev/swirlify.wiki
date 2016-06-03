@@ -1,3 +1,9 @@
+---
+# ATTENTION!
+
+This documentation is deprecated. For the latest version of the swirlify documentation please visit: http://swirlstats.com/swirlify
+---
+
 The swirlify package is always aware of your current working directory and you
 should always keep this in mind while working with swirlify. In 
 [[Creating a New Course|Creating a New Course]] we created a course called 
