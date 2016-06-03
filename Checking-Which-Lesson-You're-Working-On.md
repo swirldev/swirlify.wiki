@@ -1,3 +1,9 @@
+---
+# ATTENTION!
+
+This documentation is deprecated. For the latest version of the swirlify documentation please visit: http://swirlstats.com/swirlify
+---
+
 When creating new lessons and editing lessons it's easy to lose track of which
 lesson swirlify thinks you're working on. Much of swirlify's functionality
 when it comes to adding questions, packing a course, or testing a course
