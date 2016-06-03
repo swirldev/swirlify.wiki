@@ -1,3 +1,9 @@
+---
+# ATTENTION!
+
+This documentation is deprecated. For the latest version of the swirlify documentation please visit: http://swirlstats.com/swirlify
+---
+
 All of the projects that Team swirl works on are open source, and we encourage
 swirl course authors to make their courses open source. This document is not
 legal advice and we are not lawyers or or legal scholars. These are just our
